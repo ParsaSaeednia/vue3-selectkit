@@ -64,11 +64,11 @@ Omit `value-key` to keep whole option objects. Use a scalar or `null` in single 
 
 ## Nuxt 3 and 4
 
-Use Vue 3.5+ and vue3-selectkit 1.0.0. Add `css: ['vue3-selectkit/style.css']` to `nuxt.config.ts` and import `VueMultiselect` explicitly in your Vue component. Nuxt 4 uses `app/app.vue` by default; Nuxt 3 uses the root `app.vue`. No client-only wrapper or extra transpilation is required in the tested configurations. For a teleported dropdown, use `teleport="#teleports"`.
+Use Vue 3.5+ and vue3-selectkit 1.0.1. Add `css: ['vue3-selectkit/style.css']` to `nuxt.config.ts` and import `VueMultiselect` explicitly in your Vue component. Nuxt 4 uses `app/app.vue` by default; Nuxt 3 uses the root `app.vue`. No client-only wrapper or extra transpilation is required in the tested configurations. For a teleported dropdown, use `teleport="#teleports"`.
 
 The normal `multiple` shorthand works in 1.0.0; `:multiple="true"` remains valid. On 0.2.0, use the explicit boolean binding until upgrading. Omitting the prop or using `:multiple="false"` keeps a scalar model.
 
-Production SSR, hydration, type checking and browser interactions are checked against Nuxt 3.21.11 and 4.6.4 using the packed library. See the [Nuxt setup guide](https://parsasaeednia.github.io/vue3-selectkit/guide/nuxt) for complete instructions, remote data and SSR details. Nuxt 2 is unsupported.
+Production SSR, hydration, type checking and browser interactions are checked against Nuxt 3.21.11 and 4.7.1 using the packed library. See the [Nuxt setup guide](https://parsasaeednia.github.io/vue3-selectkit/guide/nuxt) for complete instructions, remote data and SSR details. Nuxt 2 is unsupported.
 
 ## New in 1.0.0
 

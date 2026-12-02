@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.1
+
+- Refresh the Vue build, documentation and test toolchain.
+- Verify the packed library against Nuxt 3.21.11 and 4.7.1.
+- Keep Playwright on 1.64 while the Firefox build in 1.65 crashes in browser tests.
+
 ## 1.0.0
 
 - Use Vue's `defineModel` for component model state and updates. Keep typed scalar, array, projected-value and dynamic `multiple` models, plus the public `modelValue` prop and `update:modelValue` event.

@@ -1,6 +1,6 @@
 {
   "name": "vue3-selectkit",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A typed, accessible Vue 3 select with flexible values, slots, async search and virtualization.",
   "type": "module",
   "license": "MIT",

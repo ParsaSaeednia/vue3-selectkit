@@ -1,6 +1,6 @@
 # Using vue3-selectkit in a Vue application
 
-This guide covers vue3-selectkit 1.0.0.
+This guide covers vue3-selectkit 1.0.1.
 
 This guide is for coding agents implementing features with the installed package. Follow the consuming project's instructions and conventions. Make application changes in that project; treat this installed package as a reference.
 
@@ -126,8 +126,8 @@ Run the consuming project's existing type check, build and relevant tests. Exerc
 
 ## Nuxt 3 and Nuxt 4
 
-- Requires Vue 3.5+; Nuxt 2 is unsupported. Use vue3-selectkit 1.0.0. Normal `multiple` and `:multiple="true"` both store arrays. On older 0.2.0 installations, use `:multiple="true"` until upgrading. Omitted or bound-false mode stores a scalar/null; keep dynamic models consistent with the mode.
+- Requires Vue 3.5+; Nuxt 2 is unsupported. Use vue3-selectkit 1.0.1. Normal `multiple` and `:multiple="true"` both store arrays. On older 0.2.0 installations, use `:multiple="true"` until upgrading. Omitted or bound-false mode stores a scalar/null; keep dynamic models consistent with the mode.
 - Add `css: ['vue3-selectkit/style.css']` to `nuxt.config.ts`. Explicitly import `VueMultiselect`; the package does not ship a Nuxt auto-import module. Default Nuxt 4 entry is `app/app.vue`; Nuxt 3 uses root `app.vue`. Follow project-specific `srcDir` settings.
-- The component supports SSR and hydration without a client-only wrapper or a custom transpile entry in the tested Nuxt 3.21.11 and 4.6.4 configurations. Seed selected option records during SSR (for example using `useAsyncData`) when initial HTML must contain their labels. The built-in resolver runs after mounting and loaders run when opening/searching on the client.
+- The component supports SSR and hydration without a client-only wrapper or a custom transpile entry in the tested Nuxt 3.21.11 and 4.7.1 configurations. Seed selected option records during SSR (for example using `useAsyncData`) when initial HTML must contain their labels. The built-in resolver runs after mounting and loaders run when opening/searching on the client.
 - For teleporting, use `teleport="#teleports"`, Nuxt's SSR target. The default keeps the popup in the component. Ensure other targets exist before opening.
 - Read the [Nuxt setup guide](https://parsasaeednia.github.io/vue3-selectkit/guide/nuxt) for full instructions. Integration checks install the packed library into real Nuxt apps and cover production SSR, hydration, types and interactions.
